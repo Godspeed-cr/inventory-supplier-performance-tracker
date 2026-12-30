@@ -1,4 +1,4 @@
--- Sample data for MySQL. Run AFTER 01_schema_mysql.sql
+
 USE supply_chain;
 START TRANSACTION;
 INSERT INTO suppliers VALUES (1, 'Apex Components', 'China', 21);
