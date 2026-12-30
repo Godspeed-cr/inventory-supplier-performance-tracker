@@ -81,20 +81,21 @@ inventory-supplier-performance-tracker/
 │   └── 03_analysis_queries_mysql.sql
 │
 ├── python/
-│   └── Inventory_Supplier_Performance_Analysis.ipynb
-│
-├── data/
-│   └── CSV analysis outputs
+│   ├── Inventory_Supplier_Performance_Analysis.ipynb
+│   └── README.md
 │
 ├── excel/
 │   └── Excel dashboard workbook
 │
 ├── powerbi/
-│   ├── Power BI dashboard (.pbix)
-│   └── Dashboard screenshots
+│   ├── inventory_tracker.v8.pbit
+│   ├── inventory_tracker.v8.pdf
+│   └── README.md
 │
 ├── report/
-│   └── Stakeholder report
+│   ├── Stakeholder report.pdf
+│   ├── Stakeholder report.docx
+│   └── README.md
 │
 └── README.md
 ```
