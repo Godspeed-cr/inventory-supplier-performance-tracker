@@ -85,7 +85,7 @@ inventory-supplier-performance-tracker/
 │   └── README.md
 │
 ├── excel/
-│   └── Excel dashboard workbook
+│   └── Inventory_Supplier_Performance_Excel_Dashboard
 │
 ├── powerbi/
 │   ├── inventory_tracker.v8.pbit
