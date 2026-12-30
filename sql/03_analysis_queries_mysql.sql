@@ -1,8 +1,4 @@
--- =====================================================================
--- ANALYSIS QUERIES: MySQL 8.0 version
--- In MySQL Workbench: put the cursor inside ONE query and press Ctrl+Enter to run just that query.
--- "Today" is fixed at 2026-12-12 so results are reproducible.
--- =====================================================================
+
 USE supply_chain;
 
 -- ---------- SECTION 0: DATA VALIDATION (each should return 0 rows) ----------
