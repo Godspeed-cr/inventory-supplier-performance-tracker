@@ -75,27 +75,37 @@ The Power BI solution contains four analytical pages:
 ```text
 inventory-supplier-performance-tracker/
 │
-├── sql/
-│   ├── 01_schema_mysql.sql
-│   ├── 02_sample_data_mysql.sql
-│   └── 03_analysis_queries_mysql.sql
+├── data/
+│   ├── abc_analysis.csv
+│   ├── dead_stock_proxy.csv
+│   ├── external_risk_monthly_2023_2025.csv
+│   ├── open_orders_as_of_2026-12-12.csv
+│   ├── product_inventory_analysis.csv
+│   ├── reorder_plan_indicative.csv
+│   ├── supplier_performance.csv
+│   └── README.md
+│
+├── excel/
+│   └── Inventory_Supplier_Performance_Excel_Dashboard.xlsx
+│
+├── powerbi/
+│   ├── inventory_tracker.v8.pbix
+│   ├── inventory_tracker.v8.pdf
+│   └── README.md
 │
 ├── python/
 │   ├── Inventory_Supplier_Performance_Analysis.ipynb
 │   └── README.md
 │
-├── excel/
-│   └── Inventory_Supplier_Performance_Excel_Dashboard
-│
-├── powerbi/
-│   ├── inventory_tracker.v8.pbit
-│   ├── inventory_tracker.v8.pdf
-│   └── README.md
-│
 ├── report/
-│   ├── Stakeholder report.pdf
-│   ├── Stakeholder report.docx
+│   ├── Stakeholder_Report.pdf
+│   ├── Stakeholder_Report.docx
 │   └── README.md
+│
+├── sql/
+│   ├── 01_schema_mysql.sql
+│   ├── 02_sample_data_mysql.sql
+│   └── 03_analysis_queries_mysql.sql
 │
 └── README.md
 ```
