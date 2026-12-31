@@ -1,0 +1,7 @@
+supplier_id,name,country,total_pos,open_pos,delivered_pos,on_time_pos,on_time_pct,avg_delay_days
+1,Apex Components,China,8,0,8,5,62.5,-0.12
+2,Nordic Supply Co,Sweden,16,0,16,14,87.5,-1.69
+3,Sunrise Traders,India,21,0,21,16,76.19,-0.76
+4,Global Parts Ltd,Germany,11,0,11,11,100.0,-1.55
+5,Pacific Source,Vietnam,21,6,15,2,13.33,6.07
+6,Metro Wholesale,India,9,0,9,9,100.0,-1.0

@@ -1,0 +1,7 @@
+po_id,product_id,supplier_id,quantity,order_date,expected_date,received_date,days_overdue,overdue_at_reporting_date,name_product,name_supplier
+79,5,5,99,2026-11-16,2026-12-11,,1,True,Power Bank 10000mAh,Pacific Source
+80,27,5,247,2026-11-16,2026-12-11,,1,True,Safety Goggles,Pacific Source
+81,27,5,367,2026-11-18,2026-12-13,,0,False,Safety Goggles,Pacific Source
+83,4,5,132,2026-11-20,2026-12-15,,0,False,LED Desk Lamp,Pacific Source
+84,28,5,386,2026-11-20,2026-12-15,,0,False,Hi-Vis Vest,Pacific Source
+86,5,5,155,2026-11-28,2026-12-23,,0,False,Power Bank 10000mAh,Pacific Source

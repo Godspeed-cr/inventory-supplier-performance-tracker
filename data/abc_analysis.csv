@@ -1,0 +1,31 @@
+product_id,name,category,stock_value,cumulative_value_pct,abc_class
+16,Tool Kit 40pc,Hardware,9120.0,14.227968879438246,A
+3,Bluetooth Speaker,Electronics,7986.0,26.686802154788445,A
+29,Ear Defenders,Safety Gear,4994.0,34.47786318372645,A
+12,Void Fill Paper,Packaging,4500.0,41.498242565028214,A
+15,Cordless Drill,Hardware,4455.0,48.448418152516965,A
+25,Safety Helmet,Safety Gear,2628.0,52.548319711197195,A
+11,Stretch Film Roll,Packaging,2332.5,56.18721635717194,A
+18,Padlock,Hardware,1950.0,59.22938075573604,A
+30,First Aid Kit,Safety Gear,1785.0,62.01413124365241,A
+22,Filing Folders (25pk),Office Supplies,1754.5,64.75129916020661,A
+13,Steel Bolts M8 (100pk),Hardware,1650.0,67.32543826668393,A
+26,Safety Gloves (pair),Safety Gear,1629.6,69.86775165329935,A
+9,Bubble Wrap Roll,Packaging,1608.0,72.37636721888451,A
+20,Ballpoint Pens (50pk),Office Supplies,1560.0,74.81009873773579,A
+14,Hex Nuts M8 (100pk),Hardware,1532.0,77.2001478959923,A
+17,Door Hinges (pair),Hardware,1494.4,79.53153788430727,A
+23,Whiteboard Markers (12pk),Office Supplies,1421.0,81.74841768449167,B
+7,Corrugated Box Small,Packaging,1420.8,83.96498546781469,B
+8,Corrugated Box Large,Packaging,1345.2,86.06361087753183,B
+19,A4 Paper Ream,Office Supplies,1330.0,88.13852300578324,B
+6,HDMI Cable 2m,Electronics,1134.0,89.90765860987128,B
+24,Notebook A5,Office Supplies,1065.6000000000001,91.57008444736354,B
+5,Power Bank 10000mAh,Electronics,1062.0,93.22689398135076,B
+1,USB-C Cable 1m,Electronics,1030.0,94.83378081751538,B
+21,Stapler,Office Supplies,945.0,96.30806048758875,C
+10,Packing Tape,Packaging,880.0000000000001,97.68093467770998,C
+4,LED Desk Lamp,Electronics,560.0,98.55458188960532,C
+2,Wireless Mouse,Electronics,352.0,99.10373156565382,C
+28,Hi-Vis Vest,Safety Gear,340.0,99.63416023001884,C
+27,Safety Goggles,Safety Gear,234.5,100.0,C
