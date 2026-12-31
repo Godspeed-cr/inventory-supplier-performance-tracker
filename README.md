@@ -8,6 +8,8 @@ An integrated supply chain analytics solution built using **MySQL, Python, Excel
 
 This project analyses simulated supply chain data across multiple warehouses and suppliers. It combines database querying, Python-based analysis, spreadsheet reporting and interactive Power BI dashboards to identify operational risks and improve inventory and supplier management.
 
+The analysis focuses on inventory valuation, stock availability, supplier delivery performance, purchase order monitoring and replenishment planning.
+
 ## Tools & Technologies
 
 | Technology | Application |
@@ -45,9 +47,9 @@ This project analyses simulated supply chain data across multiple warehouses and
 | Overall on-time delivery rate | 71.25% |
 | Dead-stock proxy value | $26,600 |
 
-### Supplier Performance
+### 1. Supplier Performance
 
-Pacific Source was identified as the major supplier risk:
+Pacific Source was identified as the major supplier risk.
 
 - On-time delivery rate: **13.3%**
 - Average delivery delay: **6.07 days**
@@ -55,20 +57,32 @@ Pacific Source was identified as the major supplier risk:
 
 All six currently open purchase orders were associated with Pacific Source.
 
-### Inventory Analysis
+This highlights the need for supplier performance reviews, closer order monitoring and corrective actions.
 
-The analysis identified inventory concentration, low-stock products and potential excess inventory.
+### 2. Inventory Analysis
 
-The $26,600 dead-stock figure is an indicative proxy based on stock levels and purchase-order history. It is not confirmed dead stock because sales and consumption data were unavailable.
+The analysis identified low-stock products, inventory concentration and potential excess inventory.
+
+The estimated dead-stock proxy value was **$26,600**.
+
+This is an indicative proxy based on stock levels and purchase-order history, not confirmed dead stock. Sales and consumption data were unavailable.
+
+### 3. Replenishment Analysis
+
+The project includes an indicative replenishment plan to help identify products requiring stock replenishment.
+
+The analysis considers existing stock, reorder levels and open purchase orders to support more informed inventory decisions.
 
 ## Power BI Dashboard
 
-The Power BI solution contains four analytical pages:
+The Power BI report contains four analytical pages:
 
 1. **Executive Overview:** Overall inventory and procurement KPIs.
 2. **Supplier Performance:** Supplier delivery performance and risk identification.
 3. **Inventory & Replenishment:** Stock health, low-stock products and replenishment analysis.
-4. **External Risk:** Historical external factors and supply chain context.
+4. **External Risk Analysis:** Historical external factors and supply chain context.
+
+The repository includes the Power BI report file (`.pbix`), template (`.pbit`) and PDF preview.
 
 ## Project Structure
 
@@ -88,19 +102,19 @@ inventory-supplier-performance-tracker/
 ├── excel/
 │   └── Inventory_Supplier_Performance_Excel_Dashboard.xlsx
 │
-powerbi/
-├── inventory_tracker_v8.pbit
-├── inventory_tracker.v8.pbix
-├── inventory_tracker_v8.pdf
-└── README.md
+├── powerbi/
+│   ├── inventory_tracker_v8.pbix
+│   ├── inventory_tracker.v8.pbit
+│   ├── inventory_tracker_v8.pdf
+│   └── README.md
 │
 ├── python/
 │   ├── Inventory_Supplier_Performance_Analysis.ipynb
 │   └── README.md
 │
 ├── report/
-│   ├── Stakeholder_Report.pdf
-│   ├── Stakeholder_Report.docx
+│   ├── Inventory & Supplier Performance Tracker.pdf
+│   ├── Inventory & Supplier Performance Tracker.docx
 │   └── README.md
 │
 ├── sql/
@@ -111,19 +125,30 @@ powerbi/
 └── README.md
 ```
 
+## How to Explore the Project
+
+| Project Component | What to Explore |
+|---|---|
+| SQL | Database schema, sample data and analytical queries |
+| Python | Data processing, analysis and generated outputs |
+| Excel | Inventory and supplier reporting dashboard |
+| Power BI | Interactive dashboards and business KPIs |
+| Report | Stakeholder findings, insights and recommendations |
+| Data | Processed analytical datasets used in the project |
+
 ## Business Recommendations
 
 1. Review Pacific Source's delivery performance and establish corrective actions.
 2. Prioritise monitoring of overdue purchase orders.
 3. Review excess inventory and validate slow-moving stock using consumption data.
 4. Improve replenishment planning for low-stock products.
-5. Monitor supplier delivery KPIs through regular reporting.
+5. Monitor supplier delivery KPIs through regular performance reporting.
 
 ## Limitations
 
-- Operational data is simulated.
+- Operational data is simulated for portfolio demonstration.
 - Dead-stock identification is indicative and requires sales or consumption data for confirmation.
-- External risk data is historical contextual information, not evidence of direct causation.
+- External risk data provides historical context and does not establish direct causation for supplier delays.
 - Historical external data should be refreshed before making current operational decisions.
 
 ## Author
@@ -133,3 +158,4 @@ powerbi/
 PG Business Analytics  
 Manipal Academy of Higher Education
 
+**Areas of Interest:** Business Analytics | Data Analytics | Supply Chain Analytics | Business Intelligence | product management
