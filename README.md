@@ -158,4 +158,4 @@ inventory-supplier-performance-tracker/
 PG Business Analytics  
 Manipal Academy of Higher Education
 
-**Areas of Interest:** Business Analytics | Data Analytics | Supply Chain Analytics | Business Intelligence | product management
+**Areas of Interest:** Business Analytics | Data Analytics | Supply Chain Analytics | Business Intelligence | Product management
