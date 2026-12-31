@@ -88,10 +88,11 @@ inventory-supplier-performance-tracker/
 ├── excel/
 │   └── Inventory_Supplier_Performance_Excel_Dashboard.xlsx
 │
-├── powerbi/
-│   ├── inventory_tracker.v8.pbix
-│   ├── inventory_tracker.v8.pdf
-│   └── README.md
+powerbi/
+├── inventory_tracker_v8.pbit
+├── inventory_tracker.v8.pbix
+├── inventory_tracker_v8.pdf
+└── README.md
 │
 ├── python/
 │   ├── Inventory_Supplier_Performance_Analysis.ipynb
